@@ -1,0 +1,95 @@
+* Starting client
+* Connecting to master process on port 10970
+* Analyzing classpath: 
+  - /Users/majhail/Desktop/commons-cli/target/test-classes
+  - /Users/majhail/Desktop/commons-cli/target/classes
+  - /Users/majhail/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.14.2/junit-jupiter-api-5.14.2.jar
+  - /Users/majhail/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar
+  - /Users/majhail/.m2/repository/org/junit/platform/junit-platform-commons/1.14.2/junit-platform-commons-1.14.2.jar
+  - /Users/majhail/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar
+  - /Users/majhail/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.14.2/junit-jupiter-engine-5.14.2.jar
+  - /Users/majhail/.m2/repository/org/junit/platform/junit-platform-engine/1.14.2/junit-platform-engine-1.14.2.jar
+  - /Users/majhail/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.14.2/junit-jupiter-params-5.14.2.jar
+  - /Users/majhail/.m2/repository/org/junit-pioneer/junit-pioneer/1.9.1/junit-pioneer-1.9.1.jar
+  - /Users/majhail/.m2/repository/org/junit/platform/junit-platform-launcher/1.14.2/junit-platform-launcher-1.14.2.jar
+  - /Users/majhail/.m2/repository/commons-io/commons-io/2.21.0/commons-io-2.21.0.jar
+  - /Users/majhail/.m2/repository/org/apache/commons/commons-text/1.15.0/commons-text-1.15.0.jar
+  - /Users/majhail/.m2/repository/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar
+  - /Users/majhail/.m2/repository/org/mockito/mockito-core/4.11.0/mockito-core-4.11.0.jar
+  - /Users/majhail/.m2/repository/net/bytebuddy/byte-buddy/1.12.19/byte-buddy-1.12.19.jar
+  - /Users/majhail/.m2/repository/net/bytebuddy/byte-buddy-agent/1.12.19/byte-buddy-agent-1.12.19.jar
+  - /Users/majhail/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar
+* Finished analyzing classpath
+* Generating tests for class org.apache.commons.cli.HelpFormatter
+* Test criteria:
+  - Line Coverage
+  - Branch Coverage
+  - Exception
+  - Mutation testing (weak)
+  - Method-Output Coverage
+  - Top-Level Method Coverage
+  - No-Exception Top-Level Method Coverage
+  - Context Branch Coverage
+* Setting up search algorithm for whole suite generation
+[MASTER] 10:27:47.617 [pool-2-thread-1] WARN  TestSuiteSerialization - Cannot load tests because file does not exist: /Users/majhail/Desktop/commons-cli/.evosuite/evosuite-seeds/org.apache.commons.cli.HelpFormatter.seed
+* Loaded 0 tests from /Users/majhail/Desktop/commons-cli/.evosuite/evosuite-seeds/org.apache.commons.cli.HelpFormatter.seed
+* Total number of test goals: 
+  - Line 260
+  - Branch 181
+  - Exception 0
+  - MutationFactory 532
+  - Output 55
+  - Method 50
+  - MethodNoException 50
+  - CBranchFitnessFactory 181
+* Using seed 1773757665061
+* Starting evolution
+* Search finished after 155s and 89 generations, 52763 statements, best individual has fitness: 276.9687307358075
+* Writing sequences to pool
+* Minimizing test suite
+[MASTER] 10:31:07.684 [pool-2-thread-1] WARN  TestSuiteMinimizer - Minimization timeout. Roll back to original test suite
+* Going to analyze the coverage criteria
+* Coverage analysis for criterion LINE
+* Coverage of criterion LINE: 89%
+* Total number of goals: 260
+* Number of covered goals: 231
+* Coverage analysis for criterion BRANCH
+* Coverage of criterion BRANCH: 78%
+* Total number of goals: 181
+* Number of covered goals: 141
+* Coverage analysis for criterion EXCEPTION
+* Coverage of criterion EXCEPTION: 100%
+* Total number of goals: 46
+* Number of covered goals: 46
+* Coverage analysis for criterion WEAKMUTATION
+* Coverage of criterion WEAKMUTATION: 87%
+* Total number of goals: 532
+* Number of covered goals: 464
+* Coverage analysis for criterion OUTPUT
+* Coverage of criterion OUTPUT: 62%
+* Total number of goals: 55
+* Number of covered goals: 34
+* Coverage analysis for criterion METHOD
+* Coverage of criterion METHOD: 98%
+* Total number of goals: 50
+* Number of covered goals: 49
+* Coverage analysis for criterion METHODNOEXCEPTION
+* Coverage of criterion METHODNOEXCEPTION: 98%
+* Total number of goals: 50
+* Number of covered goals: 49
+* Coverage analysis for criterion CBRANCH
+* Coverage of criterion CBRANCH: 77%
+* Total number of goals: 181
+* Number of covered goals: 140
+* Generated 119 tests with total length 1826
+* Resulting test suite's coverage: 86% (average coverage for all fitness functions)
+* Generating assertions
+[MASTER] 10:31:33.482 [pool-2-thread-1] WARN  SimpleMutationAssertionGenerator - Reached maximum time to generate assertions, aborting assertion generation
+* Resulting test suite's mutation score: 1%
+* Compiling and checking tests
+* Permissions denied during test execution: 
+  - java.lang.RuntimePermission: 
+         writeFileDescriptor: 13
+* Writing JUnit test case 'HelpFormatter_ESTest' to /Users/majhail/Desktop/commons-cli/.evosuite/tmp_2026_03_17_10_23_41/tests
+* Done!
+
